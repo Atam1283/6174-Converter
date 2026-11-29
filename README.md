@@ -14,8 +14,10 @@ gunicorn
 Installation and UsageClone the repository and enter the directory:git clone https://github.com/Atam1283/6174-Converter.git
 cd 6174-Converter
 Create and activate a virtual environment:python -m venv .venv
+
 # Windows (PowerShell):
 .venv\Scripts\Activate.ps1
+
 # Linux / macOS:
 source .venv/bin/activate
 Install dependencies from requirements.txt:pip install -r requirements.txt
@@ -37,8 +39,10 @@ gunicorn
 Kurulum ve ÇalıştırmaDepoyu klonlayın ve dizine girin:git clone https://github.com/Atam1283/6174-Converter.git
 cd 6174-Converter
 Sanal ortam oluşturun ve etkinleştirin:python -m venv .venv
+
 # Windows (PowerShell):
 .venv\Scripts\Activate.ps1
+
 # Linux / macOS:
 source .venv/bin/activate
 Bağımlılıkları requirements.txt üzerinden yükleyin:pip install -r requirements.txt
